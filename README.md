@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=MD%20DILSHAD&fontSize=64&color=0:020617,35:0F172A,70:075985,100:06B6D4&stroke=38BDF8&fontColor=F8FAFC&animation=fadeIn&desc=AI%20RESEARCHER%20%20%7C%20%20SOFTWARE%20ENGINEER&descSize=18&descAlignY=68" width="100%" alt="Md Dilshad — AI Researcher and Software Engineer"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Multilingual+NLP+%7C+Speech+AI+%7C+Information+Retrieval;Building+language+technology+for+underrepresented+communities;Research-minded.+Engineering-driven.+Always+learning." alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=AI+Researcher+%7C+Software+Engineer;Full-Stack+Developer+%7C+Web+Application+Builder;Multilingual+NLP+%7C+Speech+AI+%7C+Information+Retrieval;Building+intelligent+systems+and+scalable+software" alt="Animated introduction"/>
 </a>
 
 <p>
@@ -164,9 +164,7 @@ A web application with a Vite frontend and Express backend, integrating yt-dlp f
 ## Contribution Graph
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/Ahmad7264" alt="GitHub contribution calendar for Ahmad7264" width="100%"/>
-  <br/>
-  <sub>Contribution activity generated from the public GitHub profile.</sub>
+  <img src="https://raw.githubusercontent.com/Ahmad7264/Ahmad7264/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%"/>
 </div>
 
 ---
