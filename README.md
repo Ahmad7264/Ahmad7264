@@ -164,7 +164,9 @@ A web application with a Vite frontend and Express backend, integrating yt-dlp f
 ## Contribution Graph
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ahmad7264/Ahmad7264/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph" width="100%"/>
+  <img src="https://ghchart.rshah.org/38BDF8/Ahmad7264" alt="GitHub contribution calendar for Ahmad7264" width="100%"/>
+  <br/>
+  <sub>Contribution activity generated from the public GitHub profile.</sub>
 </div>
 
 ---
