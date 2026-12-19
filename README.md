@@ -9,9 +9,9 @@
 </a>
 
 <p>
-  <a href="https://github.com/Ahmad7264"><img src="https://img.shields.io/badge/GitHub-Ahmad7264-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://90sdhaba.in"><img src="https://img.shields.io/badge/Live_Project-90s_Dhaba-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="90s Dhaba"/></a>
-  <a href="https://github.com/Ahmad7264/Multilingual-RAG-Research"><img src="https://img.shields.io/badge/Research-Multilingual_RAG-075985?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Research"/></a>
+  <a href="https://github.com/Ahmad7264"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://90sdhaba.in"><img src="https://img.shields.io/badge/Live_Project-90s_Dhaba-0F766E?style=flat-square&logo=googlechrome&logoColor=white" alt="90s Dhaba"/></a>
+  <a href="https://github.com/Ahmad7264/Multilingual-RAG-Research"><img src="https://img.shields.io/badge/Research-Multilingual_RAG-075985?style=flat-square&logo=readthedocs&logoColor=white" alt="Research"/></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=Ahmad7264&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -36,26 +36,17 @@ I work across two connected areas: **AI research** and **software engineering**.
 
 ## <img src="https://img.shields.io/badge/RESEARCH_FOCUS-0B1220?style=for-the-badge&labelColor=0B1220" alt="Research Focus"/>
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/01-SPEECH_AI-0E7490?style=for-the-badge" alt="Speech AI"/>
-<br/><b>Low-Resource ASR</b>
-<br/><sub>Speech recognition for Maithili and underrepresented languages</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/02-MULTILINGUAL_NLP-1D4ED8?style=for-the-badge" alt="Multilingual NLP"/>
-<br/><b>Multilingual RAG</b>
-<br/><sub>Retrieval pipelines and language-aware search across Indian languages</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/03-INFORMATION_RETRIEVAL-6D28D9?style=for-the-badge" alt="Information Retrieval"/>
-<br/><b>Cross-Lingual IR</b>
-<br/><sub>Hybrid retrieval, dense search and transliteration augmentation</sub>
-</td>
-</tr>
-</table>
+<div align="left">
+
+**01 · SPEECH AI — LOW-RESOURCE ASR**  
+Maithili speech recognition, Whisper fine-tuning and evaluation for underrepresented languages.
+
+**02 · MULTILINGUAL NLP — RAG**  
+Language-aware retrieval pipelines and multilingual search across Indian languages.
+
+**03 · INFORMATION RETRIEVAL — CROSS-LINGUAL IR**  
+Hybrid retrieval, dense search, lexical matching and transliteration augmentation.
+
 </div>
 
 ## <img src="https://img.shields.io/badge/SELECTED_RESEARCH-0B1220?style=for-the-badge&labelColor=0B1220" alt="Selected Research"/>
@@ -157,10 +148,13 @@ A web application with a Vite frontend and Express backend, integrating yt-dlp f
 ## <img src="https://img.shields.io/badge/GITHUB_ACTIVITY-0B1220?style=for-the-badge&labelColor=0B1220" alt="GitHub Activity"/>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmad7264&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmad7264&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages"/>
-  <br/>
-  <img width="72%" src="https://streak-stats.demolab.com?user=Ahmad7264&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+
+  <img width="96%" src="https://github-readme-stats.vercel.app/api?username=Ahmad7264&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub statistics"/>
+
+  <img width="96%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmad7264&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages"/>
+
+  <img width="96%" src="https://streak-stats.demolab.com?user=Ahmad7264&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+
 </div>
 
 ## <img src="https://img.shields.io/badge/CONTRIBUTION_GRAPH-0B1220?style=for-the-badge&labelColor=0B1220" alt="Contribution Graph"/>
