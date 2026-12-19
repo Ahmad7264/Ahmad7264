@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=MD%20DILSHAD&fontSize=60&fontAlignY=38&desc=AI%20RESEARCHER%20%7C%20SOFTWARE%20ENGINEER&descSize=18&descAlignY=62&color=0:020617,35:075985,70:0EA5E9,100:14B8A6&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Md Dilshad — AI Researcher and Software Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=185&text=MD%20DILSHAD&fontSize=48&fontAlignY=38&desc=AI%20RESEARCHER%20%7C%20SOFTWARE%20ENGINEER&descSize=14&descAlignY=63&color=0:020617,35:075985,70:0EA5E9,100:14B8A6&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Md Dilshad — AI Researcher and Software Engineer"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=AI+Researcher+%7C+Software+Engineer;Full-Stack+Developer+%7C+Web+Application+Builder;Multilingual+NLP+%7C+Speech+AI+%7C+Information+Retrieval;Building+intelligent+systems+and+scalable+software" alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=520&height=90&lines=AI+Researcher+%7C+Software+Engineer;Full-Stack+Developer;Multilingual+NLP+%7C+Speech+AI;Building+intelligent+systems" alt="Animated introduction"/>
 </a>
 
 <p>
