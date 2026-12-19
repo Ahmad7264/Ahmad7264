@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=MD%20DILSHAD&fontSize=64&color=0:020617,35:0F172A,70:075985,100:06B6D4&stroke=38BDF8&fontColor=F8FAFC&animation=fadeIn&desc=AI%20RESEARCHER%20%20%7C%20%20SOFTWARE%20ENGINEER&descSize=18&descAlignY=68" width="100%" alt="Md Dilshad — AI Researcher and Software Engineer"/>
+<h1 style="font-size:42px; line-height:1.2; margin:18px 0 8px; color:#0F172A;">MD DILSHAD</h1>
+<p><strong>AI RESEARCHER&nbsp; | &nbsp;SOFTWARE ENGINEER</strong></p>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=AI+Researcher+%7C+Software+Engineer;Full-Stack+Developer+%7C+Web+Application+Builder;Multilingual+NLP+%7C+Speech+AI+%7C+Information+Retrieval;Building+intelligent+systems+and+scalable+software" alt="Animated introduction"/>
