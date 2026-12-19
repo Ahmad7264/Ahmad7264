@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=185&text=MD%20DILSHAD&fontSize=48&fontAlignY=38&desc=AI%20RESEARCHER%20%7C%20SOFTWARE%20ENGINEER&descSize=14&descAlignY=63&color=0:020617,35:075985,70:0EA5E9,100:14B8A6&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Md Dilshad — AI Researcher and Software Engineer"/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=8&section=header&color=0:38BDF8,50:2563EB,100:14B8A6" width="100%" alt="cyan blue accent"/>
+
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=520&height=90&lines=AI+Researcher+%7C+Software+Engineer;Full-Stack+Developer;Multilingual+NLP+%7C+Speech+AI;Building+intelligent+systems" alt="Animated introduction"/>
 </a>
@@ -18,7 +20,7 @@
 
 ---
 
-## About
+## <img src="https://img.shields.io/badge/ABOUT-0B1220?style=for-the-badge&labelColor=0B1220" alt="About"/>
 
 I'm **Md Dilshad**, an M.Tech student in **Computer Science & Engineering (AI & Data Science)** at **KL University, India**.
 
@@ -32,7 +34,7 @@ I work across two connected areas: **AI research** and **software engineering**.
 
 ---
 
-## Research Focus
+## <img src="https://img.shields.io/badge/RESEARCH_FOCUS-0B1220?style=for-the-badge&labelColor=0B1220" alt="Research Focus"/>
 
 <div align="center">
 <table>
@@ -56,7 +58,7 @@ I work across two connected areas: **AI research** and **software engineering**.
 </table>
 </div>
 
-## Selected Research
+## <img src="https://img.shields.io/badge/SELECTED_RESEARCH-0B1220?style=for-the-badge&labelColor=0B1220" alt="Selected Research"/>
 
 ### 1. Low-Resource Automatic Speech Recognition for Maithili
 Exploring Whisper-based ASR for Maithili using the AI4Bharat IndicVoices dataset.
@@ -91,7 +93,7 @@ Experiments on multilingual datasets and retrieval methods for Indian-language a
 
 ---
 
-## Technology & Tools
+## <img src="https://img.shields.io/badge/TECHNOLOGY_%26_TOOLS-0B1220?style=for-the-badge&labelColor=0B1220" alt="Technology and Tools"/>
 
 ### Programming languages
 
@@ -133,7 +135,7 @@ Experiments on multilingual datasets and retrieval methods for Indian-language a
 
 ---
 
-## Software Engineering Projects
+## <img src="https://img.shields.io/badge/SOFTWARE_PROJECTS-0B1220?style=for-the-badge&labelColor=0B1220" alt="Software Projects"/>
 
 ### 🎧 90s Dhaba — Music Streaming Platform
 A full-stack music streaming experience.
@@ -152,7 +154,7 @@ A web application with a Vite frontend and Express backend, integrating yt-dlp f
 
 ---
 
-## GitHub Activity
+## <img src="https://img.shields.io/badge/GITHUB_ACTIVITY-0B1220?style=for-the-badge&labelColor=0B1220" alt="GitHub Activity"/>
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmad7264&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub statistics"/>
@@ -161,7 +163,7 @@ A web application with a Vite frontend and Express backend, integrating yt-dlp f
   <img width="72%" src="https://streak-stats.demolab.com?user=Ahmad7264&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
 </div>
 
-## Contribution Graph
+## <img src="https://img.shields.io/badge/CONTRIBUTION_GRAPH-0B1220?style=for-the-badge&labelColor=0B1220" alt="Contribution Graph"/>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Ahmad7264/Ahmad7264/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%"/>
@@ -169,7 +171,7 @@ A web application with a Vite frontend and Express backend, integrating yt-dlp f
 
 ---
 
-## Connect
+## <img src="https://img.shields.io/badge/CONNECT-0B1220?style=for-the-badge&labelColor=0B1220" alt="Connect"/>
 
 <div align="center">
   <a href="https://github.com/Ahmad7264"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
